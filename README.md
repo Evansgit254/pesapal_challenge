@@ -45,7 +45,7 @@ To run the web application:
    cd demo_app
    python3 server.py
    ```
-2. Open `demo_app/index.html` in your favorite browser.
+2. Open your browser and go to: **[http://localhost:8000](http://localhost:8000)**
 
 ## Technical Decisions
 - **Zero-Dependency**: The entire project uses only Python's standard library to ensure it runs anywhere and demonstrates deep understanding of core concepts.

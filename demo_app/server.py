@@ -33,6 +33,16 @@ class RequestHandler(BaseHTTPRequestHandler):
         if self.path == "/tasks":
             results = db.get_table("tasks").select()
             self._send_response(results)
+        elif self.path == "/" or self.path == "/index.html":
+            self.send_response(200)
+            self.send_header('Content-Type', 'text/html')
+            self.send_header('Access-Control-Allow-Origin', '*')
+            self.end_headers()
+            try:
+                with open(os.path.join(os.path.dirname(__file__), "index.html"), "rb") as f:
+                    self.wfile.write(f.read())
+            except Exception as e:
+                self.wfile.write(f"Error loading index.html: {e}".encode())
         else:
             self._send_response({"error": "Not Found"}, 404)
 

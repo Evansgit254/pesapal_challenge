@@ -1,0 +1,11 @@
+{
+  "tasks": {
+    "schema": {
+      "id": "INTEGER",
+      "title": "STRING",
+      "status": "STRING"
+    },
+    "primary_key": "id",
+    "data": []
+  }
+}
